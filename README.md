@@ -1,115 +1,123 @@
 # Student Performance Analysis Dashboard
 
-An end-to-end data analytics project developed using Excel, MySQL, Power Query and Power BI to analyse student academic performance, attendance, study habits, and factors associated with examination scores.
-An interactive Power BI dashboard analyzing 6,607 student records to explore academic performance patterns, attendance, study habits, and related factors using Excel, SQL, Power Query and DAX.
+## Project Overview
+
+The Student Performance Analysis Dashboard is an end-to-end data analytics project designed to examine student academic performance and identify patterns associated with examination scores.
+
+The project uses a dataset containing 6,607 student records and explores the relationship between exam scores and factors such as attendance, study hours, previous scores, tutoring sessions, family income, motivation and school type.
+
+The solution combines Excel, Power Query, MySQL and Power BI to transform raw student data into an interactive analytical dashboard.
 
 ## Business Objective
 
-Analyse student performance patterns, compare examination scores across different student groups, and examine the relationships between academic performance and factors such as attendance, study hours, previous scores, tutoring sessions, family income, and motivation to support data-driven academic insights.
+The objective is to:
+- Evaluate the overall distribution of student examination scores.
+- Examine differences in average scores across student groups.
+- Analyze attendance, study hours and other factors in relation to exam performance.
+- Identify patterns that may help educators investigate areas requiring additional academic support.
+- Present key findings through an interactive dashboard.
 
-## Dashboard Sections
+## Technology Stack
 
-### 1. Overview
-
-Provides a consolidated view of student performance through key performance indicators, examination score distribution, and comparisons across gender and school type.
-
-<img width="992" height="603" alt="Student Performance Analysis Overview" src="https://github.com/bandapallijoshnasree71/Student_performance_Analysis/blob/main/Student_Performance_Analysis.png?raw=true" />
-
-### 2. Performance Analysis
-
-Explores student examination performance through score distribution, performance categories, and comparative analysis to understand the overall academic performance patterns within the dataset.
-
-<!-- Add your Performance dashboard screenshot here, if applicable -->
-
-### 3. Factor Impact Analysis
-
-Examines the correlation between examination scores and selected numerical factors, including attendance, hours studied, previous scores, tutoring sessions and sleep hours, to identify the strongest linear associations.
-
-<!-- Add your Factor Impact dashboard screenshot here, if applicable -->
-
-### 4. Trends & Insights
-
-Provides analytical perspectives on student performance patterns across relevant categories and factors, helping identify areas for further investigation.
-
-<!-- Add your Trends dashboard screenshot here, if applicable -->
-
-### 5. Insights & Key Takeaways
-
-Highlights important analytical findings from the dataset, including performance patterns, comparisons and factors showing stronger or weaker associations with examination scores.
-
-<!-- Add your Insights / Key Takeaways dashboard screenshot here, if applicable -->
-
-## Key Performance Indicators
-
-* Total Students
-* Average Exam Score
-* Pass Rate
-* Highest Exam Score
-
-## Key Findings
-
-* Analysed 6,607 student records.
-* Recorded an overall average examination score of 67.24.
-* Calculated a pass rate of 98.97% using a project-defined threshold of 60.
-* Attendance showed the strongest positive correlation with Exam Score among the five numerical factors analysed, with a correlation coefficient of approximately 0.58.
-* Hours Studied showed a positive correlation of approximately 0.45.
-* Previous Scores and Tutoring Sessions showed weaker positive correlations.
-* Sleep Hours showed almost no linear correlation with Exam Score.
-
-## Dataset
-
-The project uses the Student Performance Factors dataset.
-
-* 6,607 student records
-* 20 columns
-* Includes attendance, study hours, previous scores, sleep hours, tutoring sessions, family income, motivation, school type, and examination scores.
+| Technology | Purpose |
+|---|---|
+| Microsoft Excel | Initial data inspection and quality checks |
+| Power Query | Data cleaning and transformation |
+| MySQL | Data storage, SQL queries and analytical views |
+| Power BI | Interactive dashboard development |
+| DAX | KPI calculations and calculated columns |
 
 ## Project Workflow
 
-1. Inspected the dataset and performed initial data quality checks using Excel.
-2. Identified missing values, duplicate records, and unusual numerical values.
-3. Cleaned and transformed the data using Power Query.
-4. Replaced missing categorical values with "Unknown" and standardized data types.
-5. Imported the dataset into MySQL and created cleaned SQL views.
-6. Connected the prepared dataset to Power BI.
-7. Created DAX measures and calculated columns for KPIs and analytical categories.
-8. Developed interactive visualizations, slicers, and report navigation.
-9. Conducted correlation analysis to examine relationships between selected numerical factors and Exam Score.
-10. Interpreted analytical findings and presented them through an interactive dashboard.
+### 1. Data Inspection and Quality Assessment
+- Examined 6,607 student records across 20 columns.
+- Checked missing values, duplicate records and numeric ranges.
+- Identified 235 field-level missing values across Teacher Quality, Parental Education Level and Distance from Home.
+- Identified one examination score of 101 for further investigation rather than silently modifying the source value.
 
-## Tools and Skills
+### 2. Data Cleaning and Transformation
+- Used Power Query to handle missing categorical values by replacing nulls with "Unknown".
+- Standardized numeric and categorical data types.
+- Created data-quality flags for examination scores and study-hour values requiring investigation.
+- Prepared the cleaned dataset for analysis.
 
-* Microsoft Excel
-* MySQL
-* SQL
-* Power Query
-* Microsoft Power BI
-* DAX
-* Data Cleaning
-* Data Quality Assessment
-* Exploratory Data Analysis
-* KPI Development
-* Data Visualization
-* Correlation Analysis
-* Dashboard Design
-* Analytical Interpretation
+### 3. SQL Analysis
+- Imported the student dataset into MySQL.
+- Created cleaned SQL views to standardize missing categorical values.
+- Created a reporting view named `student_performance_powerbi`.
+- Used SQL to examine student counts, average scores and performance patterns across different categories.
 
-## Project File
+### 4. Power BI Dashboard Development
+Developed an interactive dashboard containing:
 
-Download `Student_Performance_Analysis.pbix` and open it using Microsoft Power BI Desktop.
+**Key Performance Indicators**
+- Total Students
+- Average Exam Score
+- Pass Rate
+- Highest Exam Score
 
-## Analytical Notes
+**Analytical Visualizations**
+- Exam Score Distribution
+- Average Exam Score by Gender
+- Average Exam Score by School Type
+- Top Factors Associated with Exam Performance
+- Pass Rate by Family Income
 
-* Pass Rate is calculated using an examination score threshold of 60, defined for this project.
-* Performance categories are analytical classifications defined within the project and are not official academic grading standards.
-* Correlation indicates association and does not establish causation.
-* An examination score of 101 was retained and flagged for investigation.
-* The measurement period for Hours Studied was not specified in the source dataset.
+**Interactive Features**
+- Gender filter
+- School Type filter
+- Family Income filter
+- Motivation Level filter
+- Report page navigation
 
-## Project Status
+## Key Findings
 
-Completed — data preparation, SQL-based data processing, KPI development, dashboard design, interactive filtering and analytical findings have been completed.
+- **6,607** student records were analyzed.
+- The overall average examination score was **67.24**.
+- The calculated pass rate was **98.97%**, using an examination score threshold of 60.
+- Attendance had the strongest positive correlation with Exam Score (**0.58**) among the five factors examined.
+- Hours Studied also showed a positive correlation (**0.45**).
+- Previous Scores (**0.18**) and Tutoring Sessions (**0.16**) showed weaker positive correlations.
+- Sleep Hours showed an almost negligible linear correlation with Exam Score (**-0.02**).
+- Average scores were nearly identical across gender and school type categories.
 
-## Author
+## Correlation Analysis
 
-**Joshna Sree**
+| Factor | Correlation with Exam Score |
+|---|---:|
+| Attendance | 0.581072 |
+| Hours Studied | 0.445455 |
+| Previous Scores | 0.175079 |
+| Tutoring Sessions | 0.156525 |
+| Sleep Hours | -0.017020 |
+
+These values represent linear associations, not proof of causation.
+
+## Dashboard Preview
+
+ completed Power BI dashboard is here.
+
+Example:
+
+<img width="992" height="603" alt="Student Performance Analysis Overview" src="https://github.com/bandapallijoshnasree71/Student_performance_Analysis/blob/main/Student_Performance_Analysis.png?raw=true" />
+
+## Important Analytical Notes
+
+- The pass-rate calculation uses a project-defined threshold of Exam Score >= 60. It should not be interpreted as an official institutional grading standard.
+- Performance categories (Low, Average, Good and High) are project-defined analytical bands.
+- An examination score of 101 was retained and flagged for investigation.
+- The measurement period for Hours Studied was not specified in the source dataset.
+- Correlation results indicate association and do not establish causal relationships.
+
+## Project Outcome
+
+This project demonstrates an end-to-end analytics workflow, from data quality assessment and transformation to SQL-based data preparation, DAX calculations, interactive visualization and interpretation of analytical findings.
+
+The dashboard provides a consolidated view of student performance patterns and supports further investigation into factors associated with examination outcomes.
+
+## Tools and Skills Demonstrated
+
+Excel | Data Cleaning | Power Query | SQL | MySQL | Power BI | DAX | Data Visualization | Exploratory Data Analysis | Correlation Analysis | KPI Reporting
+
+
+
