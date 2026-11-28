@@ -1,6 +1,7 @@
 # Student Performance Analysis Dashboard
 
 An end-to-end data analytics project developed using Excel, MySQL, Power Query and Power BI to analyse student academic performance, attendance, study habits, and factors associated with examination scores.
+An interactive Power BI dashboard analyzing 6,607 student records to explore academic performance patterns, attendance, study habits, and related factors using Excel, SQL, Power Query and DAX.
 
 ## Business Objective
 
